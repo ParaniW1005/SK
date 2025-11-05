@@ -1,0 +1,20 @@
+# Abaikan folder dependensi
+/node_modules
+
+# Abaikan folder build (hasil produksi)
+/dist
+/build
+
+# Abaikan file log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Abaikan file environment variables (BERISI RAHASIA)
+.env
+.env.local
+.env.*.local
+
+# Abaikan file sistem operasi
+.DS_Store
+Thumbs.db
